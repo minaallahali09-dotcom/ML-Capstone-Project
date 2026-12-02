@@ -108,4 +108,4 @@ The notebook finds the dataset automatically in `data/housing.csv`.
 
 ## Author
 
-Menna Ali
+Menna Tullah Ali Elsayed 
